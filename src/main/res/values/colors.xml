@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryColor">#D32F2F</color> <!-- Red for SOS -->
+    <color name="secondaryColor">#1976D2</color> <!-- Blue for general buttons -->
+    <color name="backgroundColor">#F5F5F5</color>
+    <color name="textColorPrimary">#212121</color>
+
+</resources>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#F9FAFB">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚨 Nearby Emergency Services"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Police Button -->
+        <Button
+            android:id="@+id/btnNearbyPolice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚔 Find Nearby Police"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Hospital Button -->
+        <Button
+            android:id="@+id/btnNearbyHospital"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏥 Find Nearby Hospitals"
+            android:backgroundTint="#388E3C"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Fire Brigade Button -->
+        <Button
+            android:id="@+id/btnNearbyFire"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚒 Find Nearby Fire Brigade"
+            android:backgroundTint="#F57C00"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Emergency Numbers Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📞 Emergency Helpline Numbers"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"
+            android:textColor="#000"/>
+
+        <!-- Emergency Numbers -->
+        <Button
+            android:id="@+id/btnPoliceCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚔 Call Police (100)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnAmbulanceCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏥 Call Ambulance (108)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnFireCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚒 Call Fire (101)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnWomenCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👩 Women Helpline (1091)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnChildCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👶 Child Helpline (1098)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnSeniorCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👴 Senior Citizen Helpline (14567)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnDisasterCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌪 Disaster Management (108)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnRoadAccidentCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚗 Road Accident Helpline (1073)"
+            android:backgroundTint="#455A64"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+    </LinearLayout>
+</ScrollView>

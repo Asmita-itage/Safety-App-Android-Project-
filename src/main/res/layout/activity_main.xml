@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECEFF1"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:spacing="16dp">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛡 Shield+ Safety Dashboard"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="10dp"/>
+
+
+        <TextView
+            android:id="@+id/tvGuide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guide❓"
+            android:textSize="14sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:layout_gravity="end"
+            android:layout_marginBottom="20dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSOS"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🚨 SOS"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="#D32F2F"
+                app:iconGravity="textStart"/>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShake"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📳 Shake to Alert"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="#1976D2"
+                app:iconGravity="textStart"/>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFakeCall"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📞 Fake Call"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="#FBC02D"
+                app:iconGravity="textStart"/>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSafeZones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📍 Safe Zones"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="#388E3C"
+                app:iconGravity="textStart"/>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNearby"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🚨 Nearby Emergency"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="#00796B"
+                app:iconGravity="textStart"/>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAlarm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔊 Sound Alarm"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="#F57C00"
+                app:iconGravity="textStart"/>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnContacts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👨‍👩‍👧‍👦 Manage Emergency Contacts"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="#512DA8"
+                app:iconGravity="textStart"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tvAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ℹ️ Shield+ Safety App\nYour personal emergency assistant.\nVersion 1.0"
+            android:textAlignment="center"
+            android:textSize="14sp"
+            android:textColor="#555"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"
+            android:background="#EEEEEE"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"/>
+    </LinearLayout>
+</ScrollView>
